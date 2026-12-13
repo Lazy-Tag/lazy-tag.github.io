@@ -56,7 +56,7 @@ h2 {
 article + article { margin-top: 1.55rem; }
 section + section { margin-top: 2.7rem; }
 h3 { font-size: 1.14rem; font-weight: bold; line-height: 1.27; text-wrap: balance; }
-.authors, .original {
+.authors, .original, .description {
   margin-top: .38rem;
   font-size: .98rem;
   line-height: 1.45;
@@ -75,7 +75,8 @@ strong { color: var(--ink); }
 .authors[lang] { margin-top: .15rem; }
 .records { list-style: none; margin: 0; padding: 0; font-size: 1rem; }
 h3 + .records, .records li + li { margin-top: .65rem; }
-.records li {
+.role { margin-top: .4rem; text-wrap: balance; }
+.position, .records li {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -103,7 +104,7 @@ footer { margin-top: 3rem; text-align: right; }
   address { margin-top: .8rem; }
   h2 { font-size: 1.5rem; margin-bottom: 1rem; }
   h3 { font-size: 1.1rem; }
-  .records li { flex-direction: column; }
+  .position, .records li { flex-direction: column; }
   .dates { font-size: .94rem; }
   article + article { margin-top: 1.4rem; }
 }
