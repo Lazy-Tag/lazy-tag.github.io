@@ -9,128 +9,87 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
-    <symbol id="github" viewBox="0 0 24 24"><path d="M9 22v-4c-4.5 1.4-4.5-2-6-2.5M15 22v-3.8c0-1.2-.4-2.2-1.1-2.7 3.7-.4 7.1-1.8 7.1-7 0-1.5-.5-2.8-1.6-3.8.2-.7.5-2-.1-3.4-1 0-2.7.8-4 1.7a14 14 0 0 0-6.6 0c-1.3-.9-3-1.7-4-1.7-.6 1.4-.3 2.7-.1 3.4C3.5 5.7 3 7 3 8.5c0 5.2 3.4 6.6 7.1 7-.7.5-1.1 1.5-1.1 2.7"/></symbol>
-  </svg>
   <main>
     <header>
-      <div class="bio">
-        <h1>Bowen Hu <span lang="zh-CN">胡博文</span></h1>
-        <p>I’m a master’s student at the School of Information, Renmin University of China. I study networked systems, multipath transmission, and short-video streaming.</p>
-        <address>
-          <a href="mailto:hbw.lazytag@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>hbw.lazytag@gmail.com</a>
-          <a href="https://github.com/Lazy-Tag"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
-        </address>
-      </div>
-      <img class="weave" src="paths.svg" alt="" width="420" height="238">
+      <img src="gate.svg" width="560" height="250" alt="The gate of Renmin University of China">
+      <h1>Bowen Hu <span lang="zh-CN">胡博文</span></h1>
+      <p>I’m a master’s student at the School of Information, Renmin University of China.</p>
+      <p>I study networked systems, with a focus on multipath transmission and <span class="term">short-video</span> streaming.</p>
+      <address>
+        <a href="mailto:hbw.lazytag@gmail.com">hbw.lazytag@gmail.com</a>
+        <a href="https://github.com/Lazy-Tag">GitHub</a>
+      </address>
     </header>
-    <section aria-labelledby="pub">
-      <h2 id="pub">Publications</h2>
-      <article>
-        <time datetime="2027">2027</time>
-        <div>
-          <h3>Amphi: Resilient Short-Video Streaming Against Swipes and Network Uncertainty</h3>
-          <p class="authors"><strong>Bowen Hu</strong>, Tong Li, Chunyu Qiao, Jingkun Cao, Xiaoyi Xu, Zhengqing Gao, Zhen Wang, Haipeng Dai, Ke Xu, Xiaoyong Du</p>
-          <p class="venue">NSDI [to appear]</p>
-        </div>
-      </article>
-      <article>
-        <time datetime="2025">2025</time>
-        <div>
+    <div class="work">
+      <section aria-labelledby="pub">
+        <h2 id="pub">Publications</h2>
+        <article>
+          <h3>Amphi: Resilient <span class="term">Short-Video</span> Streaming Against Swipes and Network Uncertainty</h3>
+          <p class="authors"><strong>Bowen&nbsp;Hu</strong>, Tong&nbsp;Li, Chunyu&nbsp;Qiao, Jingkun&nbsp;Cao, Xiaoyi&nbsp;Xu, Zhengqing&nbsp;Gao, Zhen&nbsp;Wang, Haipeng&nbsp;Dai, Ke&nbsp;Xu, Xiaoyong&nbsp;Du</p>
+          <p class="venue"><cite>NSDI <time datetime="2027">2027</time></cite> [to appear]</p>
+        </article>
+        <article>
           <h3>CROSS: A Dual-Sided Scheduling Framework for Efficient Multipath Video Streaming</h3>
-          <p class="authors"><strong>Bowen Hu</strong>, Tong Li, Chunyu Qiao, Jingkun Cao</p>
-          <p class="venue">EMS @ ACM SIGCOMM</p>
-        </div>
-        <div class="links">
-          <a href="http://iir.ruc.edu.cn/~litong/papers/Cross-A%20Dual-Sided%20Scheduling%20Framework%20for%20Efficient%20Multipath%20Video%20Streaming.pdf" aria-label="PDF · CROSS: A Dual-Sided Scheduling Framework for Efficient Multipath Video Streaming">PDF</a>
-          <a href="https://github.com/litonglab/multipath_transmission_trace_set" aria-label="Dataset · CROSS: A Dual-Sided Scheduling Framework for Efficient Multipath Video Streaming">Dataset</a>
-        </div>
-      </article>
-      <article>
-        <time datetime="2025">2025</time>
-        <div>
+          <p class="authors"><strong>Bowen&nbsp;Hu</strong>, Tong&nbsp;Li, Chunyu&nbsp;Qiao, Jingkun&nbsp;Cao</p>
+          <p class="venue"><cite>EMS @ ACM SIGCOMM <time datetime="2025">2025</time></cite>
+            <a href="http://iir.ruc.edu.cn/~litong/papers/Cross-A%20Dual-Sided%20Scheduling%20Framework%20for%20Efficient%20Multipath%20Video%20Streaming.pdf" aria-label="PDF · CROSS: A Dual-Sided Scheduling Framework for Efficient Multipath Video Streaming">PDF</a>
+            <a href="https://github.com/litonglab/multipath_transmission_trace_set" aria-label="Dataset · CROSS: A Dual-Sided Scheduling Framework for Efficient Multipath Video Streaming">Dataset</a></p>
+        </article>
+        <article>
           <h3>Reducing Bandwidth Demand for Video Streaming to Kbps</h3>
-          <p class="authors">Jingkun Cao, Tong Li, <strong>Bowen Hu</strong>, Duling Xu, Kezhi Wang, Bo Wu</p>
-          <p class="venue">IEEE INFOCOM Demo</p>
-        </div>
-        <div class="links">
-          <a href="http://iir.ruc.edu.cn/~litong/papers/Reducing%20Bandwidth%20Demand%20for%20Video%20Streaming%20to%20Kbps.pdf" aria-label="PDF · Reducing Bandwidth Demand for Video Streaming to Kbps">PDF</a>
-        </div>
-      </article>
-      <article>
-        <time datetime="2024">2024</time>
-        <div>
-          <h3>ReND: Toward Reasoning-Based BLE Neighbor Discovery by Integrating with Wi-Fi Fingerprints</h3>
-          <p class="authors">Ziwei Li, Zhaoqi Yang, <strong>Bowen Hu</strong>, Tong Li, Bo Wu, Yukuan Ding, Duling Xu, Ke Xu</p>
-          <p class="venue">IEEE/ACM IWQoS</p>
-        </div>
-        <div class="links">
-          <a href="http://iir.ruc.edu.cn/~litong/papers/ReND_Toward%20Reasoning-based%20BLE%20Neighbor%20Discovery%20by%20Integrating%20with%20Wi-Fi%20Fingerprints.pdf" aria-label="PDF · ReND: Toward Reasoning-Based BLE Neighbor Discovery by Integrating with Wi-Fi Fingerprints">PDF</a>
-        </div>
-      </article>
-      <article>
-        <time datetime="2023">2023</time>
-        <div>
-          <h3>Accelerating BLE Neighbor Discovery via Wi-Fi Fingerprints</h3>
-          <p class="authors">Tong Li, <strong>Bowen Hu</strong>, Guanjie Tu, Jinwen Shuai, Jiaxin Liang, Yukuan Ding, Ziwei Li, Ke Xu</p>
-          <p class="venue">IEEE INFOCOM Demo</p>
-        </div>
-        <div class="links">
-          <a href="http://iir.ruc.edu.cn/~litong/papers/Accelerating%20BLE%20Neighbor%20Discovery%20via%20Wi-Fi%20Fingerprints-infocom23-DEMO.pdf" aria-label="PDF · Accelerating BLE Neighbor Discovery via Wi-Fi Fingerprints">PDF</a>
-          <a href="https://github.com/litonglab/find" aria-label="FiND · Accelerating BLE Neighbor Discovery via Wi-Fi Fingerprints">FiND</a>
-        </div>
-      </article>
-    </section>
-    <section aria-labelledby="patents">
-      <h2 id="patents">Patents &amp; Applications</h2>
-      <article>
-        <time datetime="2026">2026</time>
-        <div>
+          <p class="authors">Jingkun&nbsp;Cao, Tong&nbsp;Li, <strong>Bowen&nbsp;Hu</strong>, Duling&nbsp;Xu, Kezhi&nbsp;Wang, Bo&nbsp;Wu</p>
+          <p class="venue"><cite>IEEE INFOCOM <time datetime="2025">2025</time></cite> (Demo)
+            <a href="http://iir.ruc.edu.cn/~litong/papers/Reducing%20Bandwidth%20Demand%20for%20Video%20Streaming%20to%20Kbps.pdf" aria-label="PDF · Reducing Bandwidth Demand for Video Streaming to Kbps">PDF</a></p>
+        </article>
+        <article>
+          <h3>ReND: Toward Reasoning-Based BLE Neighbor Discovery by Integrating with <span class="term">Wi-Fi</span> Fingerprints</h3>
+          <p class="authors">Ziwei&nbsp;Li, Zhaoqi&nbsp;Yang, <strong>Bowen&nbsp;Hu</strong>, Tong&nbsp;Li, Bo&nbsp;Wu, Yukuan&nbsp;Ding, Duling&nbsp;Xu, Ke&nbsp;Xu</p>
+          <p class="venue"><cite>IEEE/ACM IWQoS <time datetime="2024">2024</time></cite>
+            <a href="http://iir.ruc.edu.cn/~litong/papers/ReND_Toward%20Reasoning-based%20BLE%20Neighbor%20Discovery%20by%20Integrating%20with%20Wi-Fi%20Fingerprints.pdf" aria-label="PDF · ReND: Toward Reasoning-Based BLE Neighbor Discovery by Integrating with Wi-Fi Fingerprints">PDF</a></p>
+        </article>
+        <article>
+          <h3>Accelerating BLE Neighbor Discovery via <span class="term">Wi-Fi</span> Fingerprints</h3>
+          <p class="authors">Tong&nbsp;Li, <strong>Bowen&nbsp;Hu</strong>, Guanjie&nbsp;Tu, Jinwen&nbsp;Shuai, Jiaxin&nbsp;Liang, Yukuan&nbsp;Ding, Ziwei&nbsp;Li, Ke&nbsp;Xu</p>
+          <p class="venue"><cite>IEEE INFOCOM <time datetime="2023">2023</time></cite> (Demo)
+            <a href="http://iir.ruc.edu.cn/~litong/papers/Accelerating%20BLE%20Neighbor%20Discovery%20via%20Wi-Fi%20Fingerprints-infocom23-DEMO.pdf" aria-label="PDF · Accelerating BLE Neighbor Discovery via Wi-Fi Fingerprints">PDF</a>
+            <a href="https://github.com/litonglab/find" aria-label="FiND · Accelerating BLE Neighbor Discovery via Wi-Fi Fingerprints">FiND</a></p>
+        </article>
+      </section>
+      <section aria-labelledby="patents">
+        <h2 id="patents">Patents &amp; Applications</h2>
+        <article>
           <h3>Transmission Acknowledgment</h3>
           <p class="original" lang="zh-CN">一种传输确认方法、装置、电子设备及存储介质</p>
           <p class="authors" lang="zh-CN">乔春雨、李彤、<strong>胡博文</strong>、王震、高正擎</p>
-          <p class="venue">Chinese patent · <span>CN120750497B</span></p>
-        </div>
-      </article>
-      <article>
-        <time datetime="2026">2026</time>
-        <div>
+          <p class="venue">Chinese patent, <span>CN120750497B</span> (<time datetime="2026">2026</time>)</p>
+        </article>
+        <article>
           <h3>Managing Data Requests Based on Network Conditions</h3>
           <p class="original" lang="zh-CN">一种基于网络状态的数据请求管理方法、系统和装置</p>
           <p class="authors" lang="zh-CN">李彤、曹景堃、<strong>胡博文</strong>、谢乐、范举、杜小勇</p>
-          <p class="venue">Chinese patent application · <span>202611533466.7</span></p>
-        </div>
-      </article>
-      <article>
-        <time datetime="2026">2026</time>
-        <div>
+          <p class="venue">Chinese patent application, <span>202611533466.7</span> (<time datetime="2026">2026</time>)</p>
+        </article>
+        <article>
           <h3>Optimizing Data Transfer Between Devices and the Cloud</h3>
           <p class="original" lang="zh-CN">一种端云协同的数据传输优化方法、系统和装置</p>
           <p class="authors" lang="zh-CN">李彤、曹景堃、<strong>胡博文</strong>、谢乐、范举、杜小勇</p>
-          <p class="venue">Chinese patent application · <span>202611533587.1</span></p>
-        </div>
-      </article>
-      <article>
-        <time datetime="2026">2026</time>
-        <div>
+          <p class="venue">Chinese patent application, <span>202611533587.1</span> (<time datetime="2026">2026</time>)</p>
+        </article>
+        <article>
           <h3>Data Scheduling</h3>
           <p class="original" lang="zh-CN">数据调度方法、装置、设备及介质</p>
           <p class="authors" lang="zh-CN">乔春雨、李彤、<strong>胡博文</strong>、曹景堃、徐晓怡、王震</p>
-          <p class="venue">Chinese patent application · <span>202610194902.6</span></p>
-        </div>
-      </article>
-      <article>
-        <time datetime="2025">2025</time>
-        <div>
+          <p class="venue">Chinese patent application, <span>202610194902.6</span> (<time datetime="2026">2026</time>)</p>
+        </article>
+        <article>
           <h3>Real-Time Video Communication Using Generative AI</h3>
           <p class="original" lang="zh-CN">一种基于AIGC的实时视频通信方法</p>
           <p class="authors" lang="zh-CN">李彤、曹景堃、<strong>胡博文</strong>、杜小勇</p>
-          <p class="venue">Chinese patent application · <span>202510537931.3</span></p>
-        </div>
-      </article>
-    </section>
-    <footer><span>Bowen Hu</span><a href="#top">Back to top</a></footer>
+          <p class="venue">Chinese patent application, <span>202510537931.3</span> (<time datetime="2025">2025</time>)</p>
+        </article>
+      </section>
+      <footer><a href="#top">Back to top</a></footer>
+    </div>
   </main>
 </body>
 </html>
