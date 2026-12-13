@@ -73,6 +73,17 @@ strong { color: var(--ink); }
   font-size: 1rem;
 }
 .authors[lang] { margin-top: .15rem; }
+.records { list-style: none; margin: 0; padding: 0; font-size: 1.1rem; }
+h3 + .records, .records li + li { margin-top: .65rem; }
+.records li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .15rem 1.2rem;
+  text-wrap: pretty;
+  break-inside: avoid;
+}
+.dates { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 footer { margin-top: 3rem; text-align: right; }
 @media (min-width: 961px) and (min-height: 700px) {
   header { position: sticky; top: 3rem; }
@@ -92,6 +103,8 @@ footer { margin-top: 3rem; text-align: right; }
   address { margin-top: .8rem; }
   h2 { font-size: 1.75rem; margin-bottom: 1.3rem; }
   h3 { font-size: 1.2rem; }
+  .records li { flex-direction: column; }
+  .records .dates { font-size: 1rem; }
   article + article { margin-top: 1.6rem; }
 }
 @media print {
